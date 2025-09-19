@@ -1,6 +1,6 @@
 ## Hi there I am Suprita Devi  👋
 
-##  I specialize in machine learning, big data analytics, and AI-driven solutions across domains. Skilled in developing scalable models and leveraging predictive analytics to optimize decision-making and drive business impact.
+ I specialize in machine learning, big data analytics, and AI-driven solutions across domains. Skilled in developing scalable models and leveraging predictive analytics to optimize decision-making and drive business impact.
 
 👀 I’m interested in AI/ML, deep learning and GenAI/LLM applications.
 
