@@ -1,11 +1,12 @@
-## Hi there 👋
+## Hi there I am Suprita Devi  👋
 
+##  I specialize in machine learning, big data analytics, and AI-driven solutions across domains. Skilled in developing scalable models and leveraging predictive analytics to optimize decision-making and drive business impact.
 <!--
 **supritadevi/supritadevi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+- 🔭 I specialize in machine learning, big data analytics, and AI-driven solutions across domains. Skilled in developing scalable models and leveraging predictive analytics to optimize decision-making and drive business impact.
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
